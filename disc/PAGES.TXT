@@ -1,0 +1,68 @@
+Wikisource | A Modest Proposal | training	https://en.wikisource.org/wiki/A_Modest_Proposal
+Wikisource | On Liberty/Chapter 1 | validation	https://en.wikisource.org/wiki/On_Liberty/Chapter_1
+Wikisource | Pride and Prejudice/Chapter 1 | training	https://en.wikisource.org/wiki/Pride_and_Prejudice/Chapter_1
+Wikisource | The Communist Manifesto | training	https://en.wikisource.org/wiki/The_Communist_Manifesto
+Wikisource | The Descent of Man (Darwin)/Introduction | training	https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)/Introduction
+Wikisource | The Federalist Papers/No. 10 | training	https://en.wikisource.org/wiki/The_Federalist_Papers/No._10
+Wikisource | The Federalist Papers/No. 51 | validation	https://en.wikisource.org/wiki/The_Federalist_Papers/No._51
+Wikisource | The Rights of Man | training	https://en.wikisource.org/wiki/The_Rights_of_Man
+Wikisource | The Wealth of Nations/Book I/Chapter 1 | training	https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_I/Chapter_1
+Wikiquote | Abraham Lincoln | training	https://en.wikiquote.org/wiki/Abraham_Lincoln
+Wikiquote | Adam Smith | validation	https://en.wikiquote.org/wiki/Adam_Smith
+Wikiquote | Alexander Hamilton | training	https://en.wikiquote.org/wiki/Alexander_Hamilton
+Wikiquote | Arthur Conan Doyle | training	https://en.wikiquote.org/wiki/Arthur_Conan_Doyle
+Wikiquote | Benjamin Franklin | training	https://en.wikiquote.org/wiki/Benjamin_Franklin
+Wikiquote | Charles Darwin | training	https://en.wikiquote.org/wiki/Charles_Darwin
+Wikiquote | Charles Dickens | validation	https://en.wikiquote.org/wiki/Charles_Dickens
+Wikiquote | David Hume | training	https://en.wikiquote.org/wiki/David_Hume
+Wikiquote | Francis Bacon | training	https://en.wikiquote.org/wiki/Francis_Bacon
+Wikiquote | Frederick Douglass | training	https://en.wikiquote.org/wiki/Frederick_Douglass
+Wikiquote | Friedrich Engels | training	https://en.wikiquote.org/wiki/Friedrich_Engels
+Wikiquote | George Washington | validation	https://en.wikiquote.org/wiki/George_Washington
+Wikiquote | Henry David Thoreau | training	https://en.wikiquote.org/wiki/Henry_David_Thoreau
+Wikiquote | Jane Austen | training	https://en.wikiquote.org/wiki/Jane_Austen
+Wikiquote | John Locke | training	https://en.wikiquote.org/wiki/John_Locke
+Wikiquote | John Stuart Mill | training	https://en.wikiquote.org/wiki/John_Stuart_Mill
+Wikiquote | Jonathan Swift | validation	https://en.wikiquote.org/wiki/Jonathan_Swift
+Wikiquote | Karl Marx | training	https://en.wikiquote.org/wiki/Karl_Marx
+Wikiquote | Mark Twain | training	https://en.wikiquote.org/wiki/Mark_Twain
+Wikiquote | Mary Wollstonecraft | training	https://en.wikiquote.org/wiki/Mary_Wollstonecraft
+Wikiquote | Oscar Wilde | training	https://en.wikiquote.org/wiki/Oscar_Wilde
+Wikiquote | Thomas Jefferson | validation	https://en.wikiquote.org/wiki/Thomas_Jefferson
+Wikiquote | Thomas Paine | training	https://en.wikiquote.org/wiki/Thomas_Paine
+InfraWiki | Capitalism | training	https://www.infrawiki.us/wiki/Capitalism
+InfraWiki | Communism | validation	https://www.infrawiki.us/wiki/Communism
+InfraWiki | Dialectical materialism | training	https://www.infrawiki.us/wiki/Dialectical_materialism
+InfraWiki | Friedrich Engels | training	https://www.infrawiki.us/wiki/Friedrich_Engels
+InfraWiki | InfraWiki | training	https://www.infrawiki.us/wiki/InfraWiki
+InfraWiki | Karl Marx | training	https://www.infrawiki.us/wiki/Karl_Marx
+InfraWiki | Marxism | validation	https://www.infrawiki.us/wiki/Marxism
+InfraWiki | Marxism-Leninism | training	https://www.infrawiki.us/wiki/Marxism-Leninism
+InfraWiki | Materialism | training	https://www.infrawiki.us/wiki/Materialism
+InfraWiki | Philosophy | training	https://www.infrawiki.us/wiki/Philosophy
+InfraWiki | Socialism | training	https://www.infrawiki.us/wiki/Socialism
+InfraWiki | Vladimir Lenin | validation	https://www.infrawiki.us/wiki/Vladimir_Lenin
+Simple Wikipedia | April | training	https://simple.wikipedia.org/wiki/April
+Simple Wikipedia | Astronomy | validation	https://simple.wikipedia.org/wiki/Astronomy
+Simple Wikipedia | Computer | training	https://simple.wikipedia.org/wiki/Computer
+Simple Wikipedia | Dublin | training	https://simple.wikipedia.org/wiki/Dublin
+Simple Wikipedia | Earth | training	https://simple.wikipedia.org/wiki/Earth
+Simple Wikipedia | Economics | training	https://simple.wikipedia.org/wiki/Economics
+Simple Wikipedia | Geography | validation	https://simple.wikipedia.org/wiki/Geography
+Simple Wikipedia | Ireland | training	https://simple.wikipedia.org/wiki/Ireland
+Simple Wikipedia | Language | training	https://simple.wikipedia.org/wiki/Language
+Simple Wikipedia | London | training	https://simple.wikipedia.org/wiki/London
+Simple Wikipedia | Mathematics | training	https://simple.wikipedia.org/wiki/Mathematics
+Simple Wikipedia | Mars | validation	https://simple.wikipedia.org/wiki/Mars
+Simple Wikipedia | Philosophy | training	https://simple.wikipedia.org/wiki/Philosophy
+Simple Wikipedia | Physics | training	https://simple.wikipedia.org/wiki/Physics
+Simple Wikipedia | Planet | training	https://simple.wikipedia.org/wiki/Planet
+Simple Wikipedia | Science | training	https://simple.wikipedia.org/wiki/Science
+Simple Wikipedia | Solar System | validation	https://simple.wikipedia.org/wiki/Solar%20System
+Simple Wikipedia | Water | training	https://simple.wikipedia.org/wiki/Water
+Simple Wikipedia | Education | training	https://simple.wikipedia.org/wiki/Education
+Simple Wikipedia | European Union | training	https://simple.wikipedia.org/wiki/European%20Union
+Simple Wikipedia | English language | training	https://simple.wikipedia.org/wiki/English%20language
+Simple Wikipedia | Gravity | validation	https://simple.wikipedia.org/wiki/Gravity
+Simple Wikipedia | Democracy | training	https://simple.wikipedia.org/wiki/Democracy
+Simple Wikipedia | Book | training	https://simple.wikipedia.org/wiki/Book

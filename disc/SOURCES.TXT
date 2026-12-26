@@ -1,0 +1,37 @@
+SEBALA CD 2.1  |  Sources and modifications
+
+Hugging Face, SmolLM2-135M-Instruct and SmolLM2-360M-Instruct
+https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct
+https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct
+Apache License 2.0, see APACHE.TXT. Original BF16 weights converted
+to 32-value blocks with a signed scale and four-bit coefficients.
+Vocabulary converted to byte strings. Custom SSE2 runtime and shorter
+context limits. The base weights were kept fixed. An optional output adapter for the
+135M model was trained separately. See STUDY.TXT and PAGES.TXT.
+
+Andrej Karpathy, tinyllamas stories15M, converted to four-bit blocks.
+https://huggingface.co/karpathy/tinyllamas
+https://github.com/karpathy/llama2.c
+See LEGAL.TXT for MIT terms, the customised Nano model, reference
+books, BearSSL, zlib and the bundled root certificate information.
+
+ARTICLES.DAT and TITLES.GZ
+Simple English Wikipedia contributors, snapshot of 1 November 2023.
+https://huggingface.co/datasets/wikimedia/wikipedia
+Configuration 20231101.simple. Each article has its original page ID.
+Use the URL displayed with the article to see the source and page
+history for author credits. Dataset text is available under CC BY-SA
+3.0, see CCBYSA3.TXT. Later Wikipedia licensing terms include CC BY-SA
+4.0, see CCBYSA4.TXT. The text adaptation is shared under CC BY-SA
+4.0. Modifications include ASCII transliteration, whitespace changes,
+a length cap, compression and a title index. Some characters, figures,
+tables, citations and non-English text are missing. No endorsement by
+Wikimedia, the model publishers or the listed authors is implied.
+
+Study corpus, selected English excerpts only
+Wikisource contributors and authors https://en.wikisource.org/
+Wikiquote contributors and authors https://en.wikiquote.org/
+InfraWiki contributors https://www.infrawiki.us/
+Simple English Wikipedia contributors https://simple.wikipedia.org/
+See PAGES.TXT for original article URLs. No full additional wiki dumps
+are included. References to these projects do not imply endorsement.

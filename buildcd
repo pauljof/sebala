@@ -1,0 +1,5 @@
+set -e
+source ./env
+$CC -std=gnu11 -Os -march=pentium4 -mfpmath=sse -mstackrealign -Wall -Wno-misleading-indentation -ffunction-sections -s -Wl,--gc-sections,--major-os-version,5,--minor-os-version,1,--major-subsystem-version,5,--minor-subsystem-version,1 -static -Ibearssl-0.6/inc core.c bearssl-0.6/build/libbearssl.a -lz -lws2_32 -ladvapi32 -o disc/SEBALA.EXE
+i686-w64-mingw32-objdump -p disc/SEBALA.EXE >imports
+wc -c disc/SEBALA.EXE

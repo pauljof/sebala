@@ -1,0 +1,43 @@
+SEBALA CD 2.1  |  Study adapter
+==============================
+Use /study QUESTION for one reply. Use /model study to keep the
+adapter on for /ask and /chat. Use /model 135 for the original.
+The default reader still quotes source passages. Study is optional.
+
+Training sample                  Train pages    Validation pages
+Wikisource                              7                 2
+Wikiquote                              18                 5
+InfraWiki                               9                 3
+Simple English Wikipedia               19                 5
+Total                                  53                15
+
+Training used 12,029 token transitions from short English samples.
+Validation used 3,437. The material includes historical prose, author
+biographies, selections from attributed quotes, political discussion
+and general reference articles. Source labels and URLs in PAGES.TXT
+identify the pages. The sites were sampled, not exhaustively indexed.
+Page contents may change. The Simple Wikipedia snapshot is from 2023.
+
+Method
+The frozen SmolLM2 135M Q4 engine supplies a 576-element hidden state.
+A trainable rank-16 nonlinear residual with 18,432 parameters adjusts
+that state before the final vocabulary projection. Four training
+passes used AdamW and a regularisation penalty. The adapter takes
+73,732 bytes including the header. Its validation loss fell from
+3.7525 to 3.5478 nats per token transition.
+
+A separate test on 16 additional pages, four per source, compared
+590 transitions using the C inference engine. Mean next-token loss
+was 3.8039 without the adapter and 3.5612 with it, 6.4% lower.
+This is a small language modelling test. It measures prediction of
+the following token in reference prose. It cannot establish better
+factual accuracy, reliable attribution or a lower hallucination rate.
+
+Limits
+The adapter can reflect errors, historical assumptions and ideological
+positions. InfraWiki is an Infrared community publication. Wikiquote
+is a starting point for checking attributions. For quotations, verify
+the cited work and edition. The model can generate plausible but false
+wording. /sources shows the index, not evidence for a specific answer.
+Use /visit ID for online access, subject to availability, or /load
+to read an authorised local text. The 360M model is unchanged.

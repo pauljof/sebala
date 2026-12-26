@@ -1,0 +1,16 @@
+torch.Size([153, 80])
+torch.Size([44, 80])
+train {np.str_('InfraWiki'): np.int64(1680), np.str_('Simple Wikipedia'): np.int64(4538), np.str_('Wikiquote'): np.int64(4131), np.str_('Wikisource'): np.int64(1680)} test {np.str_('InfraWiki'): np.int64(557), np.str_('Simple Wikipedia'): np.int64(1200), np.str_('Wikiquote'): np.int64(1200), np.str_('Wikisource'): np.int64(480)}
+base 3.7524771690368652
+0 0.35 3.6871018409729004 {np.str_('InfraWiki'): -0.05057, np.str_('Simple Wikipedia'): -0.06602, np.str_('Wikiquote'): -0.06993, np.str_('Wikisource'): -0.06956}
+0 0.7 3.6431961059570312 {np.str_('InfraWiki'): -0.08109, np.str_('Simple Wikipedia'): -0.10914, np.str_('Wikiquote'): -0.11914, np.str_('Wikisource'): -0.11771}
+0 1.0 3.622021198272705 {np.str_('InfraWiki'): -0.09231, np.str_('Simple Wikipedia'): -0.12889, np.str_('Wikiquote'): -0.14502, np.str_('Wikisource'): -0.14224}
+1 0.35 3.660269021987915 {np.str_('InfraWiki'): -0.07735, np.str_('Simple Wikipedia'): -0.09206, np.str_('Wikiquote'): -0.09864, np.str_('Wikisource'): -0.09374}
+1 0.7 3.6039493083953857 {np.str_('InfraWiki'): -0.12056, np.str_('Simple Wikipedia'): -0.14497, np.str_('Wikiquote'): -0.16273, np.str_('Wikisource'): -0.15437}
+1 1.0 3.582620143890381 {np.str_('InfraWiki'): -0.13296, np.str_('Simple Wikipedia'): -0.16145, np.str_('Wikiquote'): -0.19103, np.str_('Wikisource'): -0.18076}
+2 0.35 3.644036293029785 {np.str_('InfraWiki'): -0.09263, np.str_('Simple Wikipedia'): -0.10812, np.str_('Wikiquote'): -0.116, np.str_('Wikisource'): -0.1087}
+2 0.7 3.581395387649536 {np.str_('InfraWiki'): -0.14394, np.str_('Simple Wikipedia'): -0.16397, np.str_('Wikiquote'): -0.18931, np.str_('Wikisource'): -0.17479}
+2 1.0 3.563262939453125 {np.str_('InfraWiki'): -0.1567, np.str_('Simple Wikipedia'): -0.17176, np.str_('Wikiquote'): -0.21828, np.str_('Wikisource'): -0.19792}
+3 0.35 3.633985757827759 {np.str_('InfraWiki'): -0.09887, np.str_('Simple Wikipedia'): -0.12089, np.str_('Wikiquote'): -0.1264, np.str_('Wikisource'): -0.1155}
+3 0.7 3.5659797191619873 {np.str_('InfraWiki'): -0.15423, np.str_('Simple Wikipedia'): -0.1844, np.str_('Wikiquote'): -0.20433, np.str_('Wikisource'): -0.1846}
+3 1.0 3.5478172302246094 {np.str_('InfraWiki'): -0.16836, np.str_('Simple Wikipedia'): -0.19422, np.str_('Wikiquote'): -0.23109, np.str_('Wikisource'): -0.2068}

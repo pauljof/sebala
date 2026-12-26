@@ -1,0 +1,17 @@
+/bearssl-0.6/
+/sys/
+/imports
+/checks/
+/testcd
+/checkcd
+*.iso
+*.SAV
+*.exe
+*.EXE
+*.S4
+*.parquet
+*.safetensors
+__pycache__/
+/disc/ARTICLES.DAT
+/disc/TITLES.GZ
+/corpus/data.json

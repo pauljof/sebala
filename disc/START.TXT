@@ -1,0 +1,122 @@
+SEBALA CD 2.1   |   Black-footed cat edition   |   Windows XP x86
+==================================================================
+Open SEBALA.EXE on the CD from Windows. This is a data CD. There is
+no installer, boot loader or automatic launch. Keep the CD inserted.
+For plain text use SEBALA.EXE --plain from a command prompt in the
+disc folder. The full terminal needs 80 columns by 25 rows.
+
+On a Dimension 8200 with 256 MiB, close other programs first. Start
+with the offline reader, then try the 135M model. Leave at least
+300 MiB free on the Windows temporary drive. If physical RAM is low,
+Windows can back one model with a temporary file in %TEMP%. The file
+is marked for deletion when released. Loading from CD and paging on
+an old hard drive can take time. If the machine becomes very slow
+press Esc during generation and use /free. Esc does not interrupt
+loading or a web request. To shorten later load times copy the whole
+CD to one folder on the hard drive and run SEBALA.EXE from there.
+
+Study mode
+----------
+/study What is the capital of Ireland?
+/model study       enable the adapted 135M model for /ask and /chat
+/model 135         switch back to standard SmolLM2
+/sources Smith     list matching source pages and their numbers
+/visit 1           open page 1 online, sending its URL to the site
+
+Study uses an experimental rank-16 output adapter. /study switches
+to the 135M network for one reply. When starting on 360M, switching
+networks clears the previous chat turn and leaves 135M loaded.
+Training changes next-token predictions. It does not retrieve the
+training passages or verify quotations. The 360M, Tales and Nano
+weights are unchanged. See STUDY.TXT for evaluation and limitations.
+Opening a page is optional. For source wording use /visit followed
+by /find and check the original document, edition and attribution.
+Do not use model output as the source for a quote. /sources lists
+training and validation pages and does not search the internet.
+InfraWiki reflects a distinct political viewpoint. Compare it with
+other primary and secondary sources.
+
+First session
+-------------
+/local Central processing unit
+/find instructions
+/ask Explain what a CPU does in one short sentence.
+/bench
+/mode chat
+Write a short thank you note to a neighbour.
+/mode read
+/notes
+
+Modes and accuracy
+------------------
+READ is the default. It quotes text from your notes, offline article
+titles and the active document. Related matches can be irrelevant.
+Use /read WORDS for strict keyword matching on the active source.
+/find WORDS allows partial matches. /summary ranks excerpts.
+/local TOPIC looks up a Simple English Wikipedia title on CD.
+Use /pick 1 after a list of title matches. /more continues reading.
+The offline snapshot is from 1 November 2023. It may be outdated.
+The URLs identify original articles. The live pages may have changed.
+Opening excerpts may end mid-sentence. See SOURCES.TXT for details.
+
+/ask PROMPT generates a standalone reply, using the 135M model unless
+you selected 360M. It does not automatically consult sources or notes.
+/chat PROMPT includes a short excerpt of the preceding chat exchange.
+/mode chat sends ordinary prompts to chat. /mode read restores READ.
+/new clears chat context. It does not delete the on-screen history.
+/model 135 selects SmolLM2-135M-Instruct, recommended on this Dell.
+/model 360 selects SmolLM2-360M-Instruct. Expect heavy paging on 256
+MiB. Larger models can still give worse answers. /model shows status.
+/bench times the loaded network only. For a meaningful test select
+the model first. The initial benchmark is for the built-in Nano.
+/write Once upon a time    loads TinyStories 15M for fiction.
+/raw Once upon a time      uses the original Sebala Nano model.
+/temp 0.72 changes creative sampling. Instruction replies are greedy.
+/free releases the title index, larger model and previous chat turn.
+
+Instruction and story models use a 256-token context, with at most
+192 prompt tokens including formatting and up to 112 new tokens.
+The earlier chat excerpt is limited to 100 input and 210 output
+characters. Switching loaded networks also clears it. Generated text
+can invent details or repeat itself. Always check important facts.
+The CD uses four-bit blocks with individual scales for the three
+larger models. Quantisation is lossy. The subsequent gzip stage is
+lossless. Nano uses its original eight-bit format.
+
+Other tools
+-----------
+/calc (3+5)*4
+/note The spare key is in the blue drawer.
+/notes     /save     /quit
+/load C:\NOTES.TXT    local text or basic HTML, up to 768 KiB
+/book   Sherlock Holmes    /shelf 1   Alice    /shelf 2   Time Machine
+/shelf 3   The War of the Worlds
+
+Notes are plain text stored in %APPDATA%\Sebala\MIND.SAV on the PC.
+OLD.SAV is the previous copy. Back up these files before changing them.
+The notebook holds up to 16 KiB. Only explicit notes, remember and
+some personal statements are saved. If a save fails, /save retries.
+Use /discard to quit without saving pending changes. Do not store
+passwords. The CD remains read-only. Chat history stays in RAM.
+
+Online tools (optional)
+-----------------------
+/research Pentium 4       Exa search with a keyword excerpt
+/search Pentium 4         Exa results
+/wiki Pentium 4           Wikipedia online
+/go 1                     open a numbered web result
+/open https://example.org/
+/read WORDS               check the current page locally
+
+Only explicit web tools, including /visit, send the requested query or URL to a service.
+No remote model is required. Search results and site text are not
+verified. Excerpts are separate from neural replies. This reader uses
+IPv4, TLS 1.2 with bundled roots, HTTP/1.1 and simple English text or
+HTML. No scripting, logins, challenge solving or automatic redirects.
+The 768 KiB limit applies to the received and decompressed data.
+Check the computer clock. Service changes and site policies can block
+requests. Windows XP is obsolete. Prefer offline use and avoid entering
+private data. The live XP network path has not been hardware tested.
+
+F1 help   F2 write   F3 search   F4 notes   Page Up/Down scroll
+Arrow keys edit or recall input. Esc clears the prompt. F10 exits.
